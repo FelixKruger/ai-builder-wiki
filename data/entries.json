@@ -292,8 +292,8 @@
       "blurb": "Speech synthesis, voice cloning, realtime agents, and music generation.",
       "intent": "I need a voice or audio output",
       "guide": {
-        "body": "For general voice or audio output, ElevenLabs is the default. It provides the highest quality synthetic voice and offers the quickest path to deploying voice agents. However, if your application requires sub-100ms streaming Text-to-Speech, Cartesia is the correct choice, though its voice quality may not match ElevenLabs for less latency-sensitive applications. For teams prioritizing self-hosting, full control, or avoiding commercial APIs, VoiceStudio offers an open-source, local-first platform for voice cloning and TTS, requiring you to manage the infrastructure yourself. If your output need is original music with human-like vocals, Suno v5 is the specific tool. Most teams will not need the specialized transcription or monitoring tools listed here for basic audio output generation. Speko serves as an API aggregator, useful if you plan to integrate and switch between multiple voice models, but it does not generate audio itself.",
-        "updated": "2026-11-01",
+        "body": "Most teams should start with ElevenLabs for synthetic voice quality and its Agents platform, which provides the fastest deployment path for phone-callable voice agents. However, if your application requires sub-100ms response times, switch to Cartesia, as ElevenLabs cannot match that latency. If you need a self-hosted, open-source setup for voice cloning or audiobook creation without third-party cloud dependencies, use VoiceStudio instead of ElevenLabs, though you will trade away out-of-the-box agent orchestration. For teams building complex, multi-channel conversational experiences visually rather than writing raw code, Voiceflow is the standard choice. If your focus is developer monitoring, Heard provides audio summaries of agentic coding workflows so you can track parallel tasks without watching a terminal. For local-first meeting transcription where data privacy is legally or operationally mandatory, use Meetily to keep processing entirely on your infrastructure, avoiding cloud tools like Kith, which is specifically locked into clinical note-taking workflows for therapists. If you are aggregating multiple providers under a single interface, use Speko. For specialized music generation, Suno v5 handles original tracks, and Tencent Hy-SimulMT covers real-time Chinese-English simultaneous interpretation.",
+        "updated": "2026-12-12",
         "model": "gemini:gemini-2.5-flash",
         "covers": [
           "Cartesia",
@@ -304,7 +304,8 @@
           "Speko",
           "Suno v5",
           "Tencent Hy-SimulMT",
-          "VoiceStudio"
+          "VoiceStudio",
+          "Voiceflow"
         ]
       }
     },
