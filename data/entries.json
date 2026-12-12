@@ -813,7 +813,7 @@
       "category": "ai-design-skills",
       "summary": "A public Claude system prompt for design and prototyping, generating HTML artifacts and design systems.",
       "why_it_matters": "This prompt is a transparent, worked example for configuring Claude as a design agent. It offers more foundational control than pre-packaged skills like Impeccable for custom agent development.",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-12-12",
       "source": "human:felix",
       "added": "2026-05-11",
       "refined": "2026-10-12"
@@ -1979,7 +1979,7 @@
       "category": "ai-coding",
       "summary": "OpenHands is an open-source framework for AI-driven development that enables large language models to assist with coding tasks and project management.",
       "why_it_matters": "It allows developers to integrate autonomous AI agents directly into their software development workflows, offering a more active and comprehensive approach compared to traditional AI coding assistants.",
-      "last_verified": "2026-11-01",
+      "last_verified": "2026-12-12",
       "source": "curator:2026-09-14-1101",
       "added": "2026-09-14"
     },
@@ -1990,7 +1990,7 @@
       "category": "ai-design-skills",
       "summary": "Taste-Skill is a GitHub project providing a skill registry and prompt set to enhance the aesthetic quality and originality of AI-generated design and frontend code.",
       "why_it_matters": "This tool helps address the common problem of generic AI outputs in design by offering structured guidance, allowing AI agents to produce more visually appealing results beyond basic design system prompts.",
-      "last_verified": "2026-11-01",
+      "last_verified": "2026-12-12",
       "source": "curator:2026-09-14-1101",
       "added": "2026-09-14"
     },
