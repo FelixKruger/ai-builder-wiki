@@ -826,7 +826,7 @@
       "category": "open-weights",
       "summary": "Chinese AI lab providing open-weight mixture-of-experts reasoning models.",
       "why_it_matters": "Pick DeepSeek over Qwen when your inference budget requires high-throughput mixture-of-experts routing without stepping down to smaller parameter tiers.",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-12-13",
       "source": "human:felix+youtube:theAIsearch",
       "added": "2026-05-11",
       "refined": "2026-12-09"
@@ -838,7 +838,7 @@
       "category": "open-weights",
       "summary": "Alibaba Cloud's open-weight model family — Qwen3.6 text+multimodal, Qwen3.5 Omni (text/audio/image/video), and WebWorld agent variants.",
       "why_it_matters": "The most prolific open-weight family in 2026 — base, coder, vision, audio, and agent specializations all maintained. First place to look for non-English fine-tunes.",
-      "last_verified": "2026-11-03",
+      "last_verified": "2026-12-13",
       "source": "human:felix+youtube:theAIsearch",
       "added": "2026-05-11"
     },
@@ -849,7 +849,7 @@
       "category": "open-weights",
       "summary": "Google DeepMind's open-weight model family, optimized for deployment on consumer hardware and edge devices.",
       "why_it_matters": "Pick Gemma over Llama when your deployment pipeline depends on Vertex AI integration and Google's proprietary tooling ecosystem rather than community-standard serving stacks.",
-      "last_verified": "2026-11-03",
+      "last_verified": "2026-12-13",
       "source": "human:felix+youtube:theAIsearch",
       "added": "2026-05-11",
       "refined": "2026-12-12"
