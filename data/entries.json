@@ -1598,11 +1598,12 @@
       "name": "PlugThis",
       "url": "https://plugthis.ai/",
       "category": "app-builders",
-      "summary": "PlugThis enables users to create custom Chrome extensions by describing desired functionality through natural language prompts.",
-      "why_it_matters": "This tool democratizes browser customization, allowing non-developers to rapidly build and deploy utility-focused mini-applications without coding.",
+      "summary": "Natural language generator for custom Chrome extensions that bypasses local developer setup.",
+      "why_it_matters": "Pick this over Bolt.new if your target output is strictly a browser extension rather than a full-stack web app, saving you from manually configuring manifest.json and background scripts.",
       "last_verified": "2026-11-25",
       "source": "curator:2026-07-20-0830",
-      "added": "2026-07-20"
+      "added": "2026-07-20",
+      "refined": "2026-12-13"
     },
     {
       "id": "ragflow",
