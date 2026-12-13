@@ -861,7 +861,7 @@
       "category": "inference-platforms",
       "summary": "Custom LPU silicon provider hosting open-weight models at lower latency than standard GPU APIs.",
       "why_it_matters": "Pick Groq over Together AI or vLLM when your multi-step agent loop is strictly bounded by per-call inference latency rather than throughput. It loses on model variety and context length limits, but wins on raw time-to-first-token for supported open weights.",
-      "last_verified": "2026-11-03",
+      "last_verified": "2026-12-13",
       "source": "human:felix",
       "added": "2026-05-11",
       "refined": "2026-12-08"
@@ -1131,7 +1131,7 @@
       "category": "agent-memory",
       "summary": "Zep is a long-term memory store for conversational AI applications, using temporal context graphs to manage facts and their validity over time.",
       "why_it_matters": "It provides production-scale agent memory with temporal reasoning, allowing agents to track how facts change, which is crucial for complex, evolving workflows.",
-      "last_verified": "2026-11-04",
+      "last_verified": "2026-12-13",
       "source": "curator:2026-06-12-0728",
       "added": "2026-06-12"
     },
@@ -2173,7 +2173,7 @@
       "category": "voice-audio",
       "summary": "Voiceflow is an enterprise conversational AI platform for designing, testing, and deploying AI agents across chat and voice channels.",
       "why_it_matters": "It offers a visual, collaborative workflow for building complex conversational flows, simplifying the development of interactive voice and chat experiences compared to code-centric approaches.",
-      "last_verified": "2026-11-03",
+      "last_verified": "2026-12-13",
       "source": "curator:2026-11-03-1303",
       "added": "2026-11-03"
     }
