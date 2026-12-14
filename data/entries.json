@@ -927,11 +927,12 @@
       "name": "Helicone",
       "url": "https://www.helicone.ai/",
       "category": "evals",
-      "summary": "Helicone provides logging, monitoring, and debugging for large language model applications to help builders understand and optimize their AI usage.",
-      "why_it_matters": "It offers detailed insights into LLM calls, including latency and cost, providing a more focused observability solution than broader eval platforms.",
+      "summary": "Helicone is a proxy-based LLM observability platform that captures production API traffic for cost tracking and latency monitoring.",
+      "why_it_matters": "Pick Helicone over Langfuse if you want zero-code integration via an OpenAI-compatible proxy instead of managing SDK instrumentation in your application code.",
       "last_verified": "2026-12-07",
       "source": "curator:2026-05-19-0853",
-      "added": "2026-05-19"
+      "added": "2026-05-19",
+      "refined": "2026-12-14"
     },
     {
       "id": "openswarm",
