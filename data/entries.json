@@ -1119,11 +1119,12 @@
       "name": "Headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
       "category": "mcp-tools",
-      "summary": "Headroom compresses agent tool outputs, logs, files, and RAG chunks to reduce LLM token usage while maintaining response quality.",
-      "why_it_matters": "It optimizes token efficiency for agents, which can significantly lower costs and improve performance compared to sending uncompressed data to LLMs.",
+      "summary": "Headroom compresses agent tool outputs, logs, and RAG chunks to reduce LLM token usage.",
+      "why_it_matters": "Unlike standard MCP servers that pipe raw terminal or file outputs directly into the context window, Headroom strips redundant data before ingestion. Use it when high-volume tool execution costs outweigh the parsing overhead of compression.",
       "last_verified": "2026-12-09",
       "source": "curator:2026-06-06-0657",
-      "added": "2026-06-06"
+      "added": "2026-06-06",
+      "refined": "2026-12-15"
     },
     {
       "id": "zep-ai",
