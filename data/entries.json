@@ -873,7 +873,7 @@
       "category": "inference-platforms",
       "summary": "Production-grade inference + fine-tuning platform for open-weight models, with proprietary speculative decoding and custom kernels.",
       "why_it_matters": "OpenRouter aggregates; Together engineers the stack. Pick Together when you need to fine-tune an OSS model and serve it at scale on the same platform.",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-16",
       "source": "human:felix",
       "added": "2026-05-11"
     },
@@ -1806,7 +1806,7 @@
       "category": "open-weights",
       "summary": "DeepSeek V4-Flash is an open-weight 284 billion parameter Mixture-of-Experts model, officially released for agentic capabilities and efficient long-context processing.",
       "why_it_matters": "This model significantly improves agentic performance at a lower cost than larger models, making it a strong choice for agent builders and long-context pipelines.",
-      "last_verified": "2026-11-07",
+      "last_verified": "2026-12-16",
       "source": "curator:2026-08-09-1346",
       "added": "2026-08-09"
     },
@@ -2019,7 +2019,7 @@
       "category": "mcp-tools",
       "summary": "A framework for defining and using agentic skills, designed to integrate a software development methodology into AI agents.",
       "why_it_matters": "It provides a structured approach for agents to acquire and apply skills, contrasting with general-purpose agent frameworks that often require custom skill implementation.",
-      "last_verified": "2026-11-07",
+      "last_verified": "2026-12-16",
       "source": "curator:2026-09-19-0947",
       "added": "2026-09-19"
     },
