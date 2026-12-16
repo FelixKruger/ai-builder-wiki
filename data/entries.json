@@ -894,11 +894,12 @@
       "name": "Mem0",
       "url": "https://mem0.ai/",
       "category": "agent-memory",
-      "summary": "Drop-in memory infrastructure for AI agents — automatic learning from interactions, persistent context across sessions.",
-      "why_it_matters": "If MemPalace and OB1 are the OSS DIY paths, Mem0 is the managed-service alternative. Faster to integrate when you don't want to host memory yourself.",
+      "summary": "Managed memory API that extracts and stores user facts from interactions for AI agents.",
+      "why_it_matters": "Pick this over MemPalace or OB1 when you want a hosted service instead of managing vector databases and extraction pipelines yourself.",
       "last_verified": "2026-11-13",
       "source": "human:felix",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-16"
     },
     {
       "id": "letta",
