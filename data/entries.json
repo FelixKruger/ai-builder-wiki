@@ -895,11 +895,11 @@
       "url": "https://mem0.ai/",
       "category": "agent-memory",
       "summary": "Managed memory API that extracts and stores user facts from interactions for AI agents.",
-      "why_it_matters": "Pick this over MemPalace or OB1 when you want a hosted service instead of managing vector databases and extraction pipelines yourself.",
+      "why_it_matters": "Pick this over MemPalace when you want a hosted managed service instead of maintaining your own extraction pipelines and vector database.",
       "last_verified": "2026-11-13",
       "source": "human:felix",
       "added": "2026-05-11",
-      "refined": "2026-12-16"
+      "refined": "2026-12-17"
     },
     {
       "id": "letta",
