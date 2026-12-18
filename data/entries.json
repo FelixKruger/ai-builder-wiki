@@ -1156,7 +1156,7 @@
       "category": "agent-memory",
       "summary": "Minimi provides ambient memory for Claude, capturing insights from Mac interactions and storing them as local embeddings.",
       "why_it_matters": "Unlike Claude's built-in memory, Minimi offers a shared, persistent memory that works across various AI tools, not just Claude, and processes information locally.",
-      "last_verified": "2026-11-10",
+      "last_verified": "2026-12-18",
       "source": "curator:2026-06-13-0711",
       "added": "2026-06-13"
     },
@@ -1167,7 +1167,7 @@
       "category": "retrieval-search",
       "summary": "Browse.sh is a headless browser API enabling AI agents to interact with websites, click elements, fill forms, and extract data.",
       "why_it_matters": "This tool enables agents to perform dynamic, multi-step web interactions (e.g., clicks, forms) unlike static scraping APIs (e.g., Firecrawl) or pure search tools (e.g., You.com). Use it for agents requiring authenticated sessions or complex workflows.",
-      "last_verified": "2026-11-10",
+      "last_verified": "2026-12-18",
       "source": "curator:2026-06-13-0711",
       "added": "2026-06-13",
       "refined": "2026-10-14"
@@ -1424,7 +1424,7 @@
       "category": "ai-coding",
       "summary": "GitHub Copilot is an AI coding assistant that provides inline code completions, chat, and agent capabilities across various IDEs.",
       "why_it_matters": "It is one of the most widely adopted AI coding tools, offering broad IDE support and an agent mode for multi-file changes and task automation, unlike many standalone AI IDEs.",
-      "last_verified": "2026-11-10",
+      "last_verified": "2026-12-18",
       "source": "curator:2026-07-09-0907",
       "added": "2026-07-09"
     },
