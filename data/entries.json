@@ -516,7 +516,7 @@
       "category": "evals",
       "summary": "Open-source eval framework from the UK AI Safety Institute for public model capability evaluations.",
       "why_it_matters": "Use Inspect if you are publishing model capability evaluations for public scrutiny and reproducibility. Unlike general-purpose eval frameworks like DeepEval or Braintrust, Inspect is the established standard for transparent, externally verifiable model assessments.",
-      "last_verified": "2026-11-12",
+      "last_verified": "2026-12-20",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-08-22"
@@ -976,7 +976,7 @@
       "category": "agent-frameworks",
       "summary": "Dify is a low-code platform offering an all-in-one toolchain for building, deploying, and managing AI applications with agentic and retrieval-augmented workflows.",
       "why_it_matters": "It provides a visual workflow builder to orchestrate tool-using agents, distinguishing it from code-centric agent frameworks by simplifying AI application development.",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-20",
       "source": "curator:2026-05-25-0942",
       "added": "2026-05-25"
     },
@@ -2042,7 +2042,7 @@
       "category": "mcp-tools",
       "summary": "Univer is an open-source office suite harness that allows AI agents to interact with spreadsheets, documents, slides, and PDFs within a single runtime.",
       "why_it_matters": "It provides a standardized and integrated environment for AI agents to perform complex tasks involving various office document formats, enhancing agent capabilities for productivity.",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-20",
       "source": "curator:2026-09-23-1019",
       "added": "2026-09-23"
     },
