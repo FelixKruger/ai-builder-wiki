@@ -908,7 +908,7 @@
       "category": "agent-memory",
       "summary": "Persistent-agent framework with continual learning — direct descendant of UC Berkeley's MemGPT research.",
       "why_it_matters": "The research-backed approach to agent memory: hierarchical context, self-editing memory blocks. Different mental model from drop-in retrieval like Mem0.",
-      "last_verified": "2026-11-13",
+      "last_verified": "2026-12-22",
       "source": "human:felix",
       "added": "2026-05-11"
     },
@@ -1190,7 +1190,7 @@
       "category": "mcp-tools",
       "summary": "Publora is a social media API and MCP server for AI agents, enabling programmatic scheduling and publishing of content across 10 platforms from a single endpoint.",
       "why_it_matters": "It simplifies social media management for AI agents by providing a unified API and MCP integration, eliminating the need to wire multiple OAuth flows for different platforms.",
-      "last_verified": "2026-11-13",
+      "last_verified": "2026-12-22",
       "source": "curator:2026-06-14-0727",
       "added": "2026-06-14"
     },
@@ -1201,7 +1201,7 @@
       "category": "inference-platforms",
       "summary": "Ollama allows developers to run large language models locally on their own machines, providing a self-hosted AI experience.",
       "why_it_matters": "It offers a way to experiment with and deploy open-weight models without cloud costs, contrasting with hosted inference platforms like Groq or Together AI.",
-      "last_verified": "2026-11-14",
+      "last_verified": "2026-12-22",
       "source": "curator:2026-06-15-0744",
       "added": "2026-06-15"
     },
