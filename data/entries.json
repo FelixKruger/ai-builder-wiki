@@ -528,7 +528,7 @@
       "category": "evals",
       "summary": "Braintrust is an evaluation, logging, and prompt-testing platform for LLM applications.",
       "why_it_matters": "Its strength lies in first-class diffing and regression testing for prompt and model changes. This provides a more direct workflow for iterative development than general observability platforms like Langfuse or Helicone.",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-23",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-09-01"
@@ -1457,7 +1457,7 @@
       "category": "agent-memory",
       "summary": "Memory OS is a 7-layer, local-first memory operating system designed for Hermes Agent, providing persistent, surgically token-efficient memory.",
       "why_it_matters": "It addresses context loss in agentic AI by offering a private, provider-agnostic, and highly structured memory infrastructure that runs entirely on the user's machine.",
-      "last_verified": "2026-11-14",
+      "last_verified": "2026-12-23",
       "source": "curator:2026-07-11-0727",
       "added": "2026-07-11"
     },
@@ -2053,7 +2053,7 @@
       "category": "mcp-tools",
       "summary": "Paperclip is an open-source \"Office Harness\" that provides a runtime environment for AI agents to manage work across spreadsheets, documents, and other office applications.",
       "why_it_matters": "It offers a unified platform for agents to interact with common office tools, enabling complex automated workflows that would otherwise require custom integrations for each application.",
-      "last_verified": "2026-11-14",
+      "last_verified": "2026-12-23",
       "source": "curator:2026-09-26-1020",
       "added": "2026-09-26"
     },
