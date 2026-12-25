@@ -894,12 +894,12 @@
       "name": "Mem0",
       "url": "https://mem0.ai/",
       "category": "agent-memory",
-      "summary": "Managed memory API that extracts and stores user facts from interactions for AI agents.",
-      "why_it_matters": "Pick this over MemPalace when you want a hosted managed service instead of maintaining your own extraction pipelines and vector database.",
+      "summary": "Managed API that automatically extracts and stores user facts from interactions for AI agents.",
+      "why_it_matters": "Pick this over MemPalace when you want a hosted service that handles extraction and vector storage out of the box instead of maintaining local pipelines.",
       "last_verified": "2026-12-21",
       "source": "human:felix",
       "added": "2026-05-11",
-      "refined": "2026-12-17"
+      "refined": "2026-12-25"
     },
     {
       "id": "letta",
