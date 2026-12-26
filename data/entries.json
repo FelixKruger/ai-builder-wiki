@@ -871,11 +871,12 @@
       "name": "Together AI",
       "url": "https://www.together.ai/",
       "category": "inference-platforms",
-      "summary": "Production-grade inference + fine-tuning platform for open-weight models, with proprietary speculative decoding and custom kernels.",
-      "why_it_matters": "OpenRouter aggregates; Together engineers the stack. Pick Together when you need to fine-tune an OSS model and serve it at scale on the same platform.",
+      "summary": "Managed inference and fine-tuning platform for open-weight models utilizing custom CUDA kernels and speculative decoding.",
+      "why_it_matters": "Pick Together over OpenRouter when you need to fine-tune a custom open-weight model and serve it at scale on the same infrastructure rather than just routing API calls.",
       "last_verified": "2026-12-16",
       "source": "human:felix",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-26"
     },
     {
       "id": "wan",
