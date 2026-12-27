@@ -540,7 +540,7 @@
       "category": "evals",
       "summary": "Open-source LLM observability — traces, evals, prompts, self-hostable.",
       "why_it_matters": "This is the default open-source choice for LLM observability, offering full tracing, evals, and prompt management. Pick it over commercial options like Braintrust or Helicone if you require self-hosting or full data control.",
-      "last_verified": "2026-11-18",
+      "last_verified": "2026-12-27",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-08-26"
@@ -1515,7 +1515,7 @@
       "category": "app-builders",
       "summary": "An agent in ChatGPT that automates tasks across applications and files, enabling the creation of documents, spreadsheets, presentations, and websites.",
       "why_it_matters": "It expands ChatGPT's capabilities beyond conversational AI to direct task execution and content generation across various workplace applications, offering a direct competitor to other AI-driven app builders.",
-      "last_verified": "2026-11-17",
+      "last_verified": "2026-12-27",
       "source": "curator:2026-07-14-0730",
       "added": "2026-07-14"
     },
@@ -1526,7 +1526,7 @@
       "category": "ai-design-skills",
       "summary": "Meta's open-source agent-ready design system provides reusable components and guidelines for building consistent user interfaces.",
       "why_it_matters": "It offers a structured approach for AI agents to generate UIs that adhere to a consistent design language, addressing the challenge of generic AI-built interfaces.",
-      "last_verified": "2026-11-17",
+      "last_verified": "2026-12-27",
       "source": "curator:2026-07-14-0730",
       "added": "2026-07-14"
     },
