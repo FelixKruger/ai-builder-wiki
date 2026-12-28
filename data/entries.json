@@ -918,11 +918,12 @@
       "name": "Suno v5",
       "url": "https://suno.com/",
       "category": "voice-audio",
-      "summary": "Suno v5 is an AI music generation tool that creates full-length tracks with human-like vocals across various genres.",
-      "why_it_matters": "This tool allows creators to produce original, royalty-free music efficiently, providing a cost-effective alternative to traditional music production.",
+      "summary": "Suno generates full-length musical tracks with vocals and instrumentation from text prompts.",
+      "why_it_matters": "Pick this over ElevenLabs or Cartesia when you need to output complete songs rather than streaming voice synthesis or speech cloning.",
       "last_verified": "2026-12-03",
       "source": "curator:2026-05-18-0634",
-      "added": "2026-05-18"
+      "added": "2026-05-18",
+      "refined": "2026-12-28"
     },
     {
       "id": "helicone",
