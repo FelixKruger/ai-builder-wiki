@@ -576,7 +576,7 @@
       "category": "app-builders",
       "summary": "Generate React/Next.js UIs from prompts — full-stack mode, git sync, deploy to Vercel in one click.",
       "why_it_matters": "Use this for rapid React/Next.js UI scaffolding directly deployable to Vercel. It beats general-purpose app builders like Atoms for Vercel-native component generation, but is limited to that stack.",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-29",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-09-20"
@@ -1538,7 +1538,7 @@
       "category": "agent-frameworks",
       "summary": "Sim is an open-source workspace for building, deploying, and orchestrating AI agents and workflows.",
       "why_it_matters": "Sim provides an integrated open-source workspace for agent development, deployment, and orchestration. This offers a more centralized operational environment than standalone frameworks like LangGraph, and more control than low-code platforms like Dify, for teams requiring self-hosted agent lifecycle management.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-29",
       "source": "curator:2026-07-15-0744",
       "added": "2026-07-15",
       "refined": "2026-10-18"
@@ -1550,7 +1550,7 @@
       "category": "ai-design-skills",
       "summary": "Hallmark is an open-source design skill for AI coding assistants that aims to eliminate generic AI-generated UI outputs.",
       "why_it_matters": "It provides a targeted solution for improving the aesthetic quality of AI-generated designs, addressing a common limitation of current AI design tools.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-29",
       "source": "curator:2026-07-15-0744",
       "added": "2026-07-15"
     },
