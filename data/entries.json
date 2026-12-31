@@ -919,11 +919,11 @@
       "url": "https://suno.com/",
       "category": "voice-audio",
       "summary": "Suno generates complete musical tracks with vocals and instrumentation from text prompts.",
-      "why_it_matters": "Pick this over ElevenLabs or Cartesia when your product requires end-to-end songs rather than real-time speech synthesis or voice cloning.",
+      "why_it_matters": "Pick this over ElevenLabs or Cartesia when your product needs whole songs with lyrics and arrangement rather than isolated speech synthesis or real-time voice streaming.",
       "last_verified": "2026-12-03",
       "source": "curator:2026-05-18-0634",
       "added": "2026-05-18",
-      "refined": "2026-12-30"
+      "refined": "2026-12-31"
     },
     {
       "id": "helicone",
