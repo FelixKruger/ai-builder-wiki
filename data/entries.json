@@ -1077,12 +1077,12 @@
       "name": "Luma Dream Machine",
       "url": "https://lumalabs.ai/app",
       "category": "ai-video",
-      "summary": "Text-to-video and image-to-video generation model focused on cinematic motion control.",
-      "why_it_matters": "Pick this over PixVerse when you need native 1080p output and a draft mode to iterate on camera trajectories before committing to full-res generation.",
+      "summary": "Text-to-video and image-to-video generation model with native camera motion controls.",
+      "why_it_matters": "Pick this over PixVerse when you need native 1080p output and a draft mode to iterate on camera trajectories before committing to full-resolution generation.",
       "last_verified": "2026-11-29",
       "source": "curator:2026-06-01-0733",
       "added": "2026-06-01",
-      "refined": "2026-12-09"
+      "refined": "2027-01-01"
     },
     {
       "id": "coremem",
