@@ -1974,12 +1974,12 @@
       "name": "Google Pics",
       "url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/images/u/0/create?usp%3Ddot_new&followup=https://docs.google.com/images/u/0/create?usp%3Ddot_new&ltmpl=pix&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S185581107:1788862110811128",
       "category": "ai-design-skills",
-      "summary": "Google Pics generates and edits images via text prompts natively within Google Workspace applications.",
-      "why_it_matters": "Unlike local-first alternatives like Open Design, pick this when your workflow requires zero setup and immediate document embedding over data privacy.",
+      "summary": "Google Docs image generation embeds text-to-image creation directly inside Google Workspace applications.",
+      "why_it_matters": "Pick this over Open Design when your team lives in Google Docs and requires zero setup, at the cost of data privacy.",
       "last_verified": "2026-12-08",
       "source": "curator:2026-09-08-1007",
       "added": "2026-09-08",
-      "refined": "2026-12-14"
+      "refined": "2027-01-02"
     },
     {
       "id": "openhands",
